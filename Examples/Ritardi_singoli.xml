@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Opra xmlns="https://transmodel-cen.eu/opra/1.0" xmlns:netex="http://www.netex.org.uk/netex"
+	xmlns:siri="http://www.siri.org.uk/siri" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="https://transmodel-cen.eu/opra/1.0 https://raw.githubusercontent.com/TransmodelEcosystem/OpRa/refs/heads/1.0rc/xsd/opra.xsd">
+	<ServiceDelivery>
+		<siri:ResponseTimestamp>2025-03-22T00:05:00Z</siri:ResponseTimestamp>
+		<opraFunctionalDeliveries>
+			<OpraPayloadDelivery>
+				<siri:ResponseTimestamp>2025-03-22T00:05:00Z</siri:ResponseTimestamp>
+				<Description>Trasmissione di ritardi a livello di singolo evento.</Description>
+				<dataObjects>
+					<IndicatorFrame>
+						<!-- Intervallo di validità dei dati. -->
+						<netex:ValidBetween>
+							<!-- Inizio intervallo di validità dei dati. -->
+							<netex:FromDate>2025-03-16T00:00:00</netex:FromDate>
+							<!-- Fine intervallo di validità dei dati. -->
+							<netex:ToDate>2025-03-18T23:59:59</netex:ToDate>
+						</netex:ValidBetween>
+						<!-- Livello di preparazione dei dati: raw/cleansed/processed. -->
+						<PreparednessLevel>Cleansed</PreparednessLevel>
+						<!-- Contenitore dei singoli eventi. -->
+						<indicatorLogEntries>
+							<!-- Ritardo. -->
+							<LateDatedVehicleJourneyEntry>
+								<!-- Identificativo della corsa in ritardo. -->
+								<netex:DatedVehicleJourneyRef ref="Test:DVJ:20250317_1700" />
+								<!-- Durata del ritardo (PT: Positive Time; M: minuti). -->
+								<DelayDuration>PT5M</DelayDuration>
+								<!-- Riferimento alla situazione, contesto del ritardo. -->
+								<siri:SituationRef>
+									<!-- Identificativo della situazione. -->
+									<siri:SituationSimpleRef>...</siri:SituationSimpleRef>
+								</siri:SituationRef>
+							</LateDatedVehicleJourneyEntry>
+						</indicatorLogEntries>
+					</IndicatorFrame>
+				</dataObjects>
+			</OpraPayloadDelivery>
+		</opraFunctionalDeliveries>
+	</ServiceDelivery>
+</Opra>
